@@ -1,0 +1,252 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Georgia', serif;
+    background: linear-gradient(135deg, #fce4ec, #fff1f2, #f8dce8);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #805568;
+}
+
+.portada {
+    background: rgba(255, 255, 255, 0.85);
+    width: 90%;
+    max-width: 500px;
+    padding: 45px 30px;
+    text-align: center;
+    border-radius: 25px;
+    box-shadow: 0 10px 35px rgba(160, 100, 125, 0.15);
+    border: 1px solid #f5d5e1;
+}
+
+.corazon {
+    font-size: 45px;
+    color: #d982a4;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-size: 35px;
+    margin-bottom: 20px;
+    color: #b76e8b;
+}
+
+.portada p {
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.sobre {
+    font-size: 85px;
+    margin: 25px 0;
+}
+
+button {
+    background: #d98ba8;
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #bd6f8d;
+    transform: scale(1.05);
+}
+
+.detalle {
+    font-size: 13px !important;
+    margin-top: 25px;
+    color: #ae8495;
+}
+
+/* Animación de entrada */
+.portada {
+    animation: aparecer 1.2s ease;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Movimiento del sobre */
+.sobre {
+    animation: latido 2s infinite;
+}
+
+@keyframes latido {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.12);
+    }
+}
+
+/* Corazones flotantes */
+.corazon-flotante {
+    position: fixed;
+    bottom: -30px;
+    color: #d98ba8;
+    font-size: 22px;
+    animation: flotar 6s linear infinite;
+    pointer-events: none;
+}
+
+@keyframes flotar {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+.frases {
+    background: #fff1f5;
+    padding: 15px;
+    border-radius: 18px;
+    margin: 20px 0;
+}
+
+.frases p {
+    font-size: 15px;
+    color: #a66d83;
+    margin: 12px 0;
+}
+
+h2 {
+    color: #bd7894;
+    margin: 15px 0;
+}
+
+/* FONDO GALÁCTICO */
+body {
+    background:
+        radial-gradient(ellipse at 20% 20%, #573b83 0%, transparent 40%),
+        radial-gradient(ellipse at 80% 80%, #693c83 0%, transparent 40%),
+        radial-gradient(ellipse at 50% 50%, #172044 0%, #080d20 100%);
+    background-attachment: fixed;
+    overflow-x: hidden;
+    color: #f5eaff;
+}
+
+/* TARJETA TRANSPARENTE */
+.portada {
+    background: rgba(24, 24, 55, 0.88);
+    border: 1px solid rgba(211, 180, 255, 0.5);
+    box-shadow: 0 0 35px rgba(175, 120, 255, 0.25);
+    color: #f5eaff;
+}
+
+/* TÍTULOS */
+h1, h2 {
+    color: #e5c8ff;
+    text-shadow: 0 0 12px rgba(206, 160, 255, 0.5);
+}
+
+/* TEXTOS */
+.portada p {
+    color: #e4d8f5;
+}
+
+/* BOTONES */
+button {
+    background: linear-gradient(135deg, #9871d5, #d28dbd);
+    color: white;
+    box-shadow: 0 0 15px rgba(190, 140, 255, 0.3);
+}
+
+button:hover {
+    background: linear-gradient(135deg, #b18ce9, #e3a5d0);
+}
+
+/* RAZONES */
+.razon {
+    background: rgba(116, 91, 157, 0.22);
+    border-left: 4px solid #c6a0ff;
+    border-radius: 12px;
+}
+
+.razon span {
+    color: #e3c3ff;
+}
+
+.razon p {
+    color: #f1e6ff;
+}
+
+.final-razones {
+    color: #e7c5ff;
+}
+
+/* SOBRE */
+.sobre-carta {
+    background: rgba(138, 103, 184, 0.2);
+    border: 1px solid #c5a2ef;
+    color: #f4dcff;
+}
+
+.sobre-carta span {
+    color: #f0dfff;
+}
+
+/* ESTRELLAS */
+.estrella {
+    position: fixed;
+    top: -30px;
+    color: #fff5c9;
+    pointer-events: none;
+    z-index: 0;
+    text-shadow: 0 0 12px #d9baff, 0 0 20px #a98aff;
+    animation: viajarEstrella linear forwards;
+}
+
+@keyframes viajarEstrella {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+
+    15% {
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(110vh) rotate(180deg);
+        opacity: 0;
+    }
+}
+
+/* BRILLO DE LA TARJETA */
+.portada {
+    position: relative;
+    z-index: 2;
+    animation: aparecer 1.2s ease;
+}
